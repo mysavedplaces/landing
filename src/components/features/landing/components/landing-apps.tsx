@@ -15,6 +15,7 @@ const NAVIGATORS = [
     { id: 'mapsme', name: 'Maps.me', icon: '/images/apps/mapsme.png' },
     { id: 'openstreetmap', name: 'OSM', icon: '/images/apps/openstreetmap.png' },
     { id: 'organic-maps', name: 'Organic', icon: '/images/apps/organic-maps.png' },
+    { id: 'osmand', name: 'OsmAnd', icon: '/images/apps/osmand.png' },
     { id: 'yandex-maps', name: 'Yandex', icon: '/images/apps/yandex-maps.png' },
     { id: 'citymapper', name: 'Citymapper', icon: '/images/apps/citymapper.png' },
     { id: 'moovit', name: 'Moovit', icon: '/images/apps/moovit.png' },
