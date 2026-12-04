@@ -5,7 +5,7 @@ export const PrivacyPolicyApp = () => {
                 <header className="space-y-3 sm:space-y-4">
                     <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">Privacy Policy</h1>
 
-                    <p className="text-sm text-gray-500">Last updated: May 7, 2026</p>
+                    <p className="text-sm text-gray-500">Last updated: December 4, 2026</p>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
                         This Privacy Policy applies to the <span className="font-medium">My Saved Places</span> mobile
@@ -17,16 +17,16 @@ export const PrivacyPolicyApp = () => {
                     <h2 className="text-lg font-semibold sm:text-xl">Overview</h2>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
-                        This application respects your privacy. We do not use advertising SDKs, third-party analytics
-                        SDKs, or tracking technologies in the mobile app.
+                        This application respects your privacy. It has no user accounts and no servers of its own, and
+                        we do not use advertising SDKs, third-party analytics SDKs, or tracking technologies in the
+                        mobile app.
                     </p>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
-                        Data created while using the app is stored locally on your device and, on supported iOS devices,
-                        may be synchronized with your personal iCloud account. Some features you actively use, such as
-                        place search, map display, reverse geocoding, and opening a destination in another app, may
-                        transmit the minimum necessary search text, coordinates, language or locale preference, or
-                        technical request data to the relevant service providers.
+                        Data you create in the app is stored on your device and, on supported iOS devices, may be
+                        synchronized with your personal iCloud account. Some features you actively use, such as place
+                        search, map display, and opening or sharing a destination, send the minimum necessary search
+                        text, coordinates, or technical request data to the relevant service providers.
                     </p>
                 </section>
 
@@ -34,16 +34,18 @@ export const PrivacyPolicyApp = () => {
                     <h2 className="text-lg font-semibold sm:text-xl">Data Storage</h2>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
-                        The app allows users to save locations (&quot;saved places&quot;), organize them into lists,
-                        select preferred external apps, and choose an app language. This data is stored locally on your
-                        device.
+                        The app lets you save locations (&quot;saved places&quot;) with names, notes, and icons,
+                        organize them into lists and trips, pin and archive them, and choose preferred external apps. It
+                        also keeps your recent searches, the last map position, and settings such as the app language,
+                        theme, and map style. All of this is stored on your device.
                     </p>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
-                        If iCloud synchronization is available and enabled on your device, including when it is enabled
-                        by default on supported iOS devices, the app may store this data in your personal iCloud account
-                        in order to keep your saved places synchronized across your devices and prevent data loss when
-                        reinstalling the app or switching devices. You can turn iCloud Sync off in the app settings.
+                        If iCloud Sync is available and enabled on your device (it is on by default on supported iOS
+                        devices), the app stores your saved places, lists, and selected apps in your personal iCloud
+                        account to keep them in sync across your Apple devices and to keep them when you reinstall the
+                        app or switch devices. Recent searches and settings stay on the device. You can turn iCloud Sync
+                        off in the app settings.
                     </p>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
@@ -55,18 +57,15 @@ export const PrivacyPolicyApp = () => {
                     <h2 className="text-lg font-semibold sm:text-xl">Location Access</h2>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
-                        The app may request access to your device&apos;s location in order to display your current
-                        position on the map and help you choose places.
+                        The app may ask for access to your device&apos;s location to show your current position on the
+                        map and help you choose places.
                     </p>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
-                        Your current device location is used to show your position on the map and help you choose
-                        places. We do not upload your current device location to our servers for storage, advertising,
-                        analytics, tracking, or profiling. If you choose to search, reverse geocode coordinates, open a
-                        destination in another app, or share a location link, the relevant search text, coordinates, or
-                        language or locale preference may be transmitted as needed to complete that request. For place
-                        search, coordinates may include the current map center or current location when available, so
-                        the app can prioritize nearby or country-relevant results.
+                        Your current location is used on the device. We do not upload it to any server for storage,
+                        advertising, analytics, tracking, or profiling. The app also checks on the device whether you
+                        are in mainland China, so that places open at the right spot in map apps that use Chinese map
+                        coordinates there. The result of this check is not sent anywhere.
                     </p>
                 </section>
 
@@ -74,22 +73,48 @@ export const PrivacyPolicyApp = () => {
                     <h2 className="text-lg font-semibold sm:text-xl">Search, Maps, and Third-Party Services</h2>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
-                        The app uses an API layer operated for My Saved Places to process place search and reverse
-                        geocoding requests. This API layer forwards search text, optional map-center or current-location
-                        coordinates, and language or locale preference to a geocoding provider, currently LocationIQ,
-                        only to return matching places or human-readable addresses.
+                        Place search uses Apple Maps search provided by Apple. The search text and the center of the
+                        visible map are sent to Apple only to return matching places, with nearby results first.
+                        Apple&apos;s handling of this data is governed by Apple&apos;s privacy policy.
                     </p>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
-                        The app also loads map styles and map tiles from external map service providers, such as
-                        OpenFreeMap, so the map can be displayed.
+                        The app loads map styles and map tiles from OpenFreeMap so the map can be displayed. These
+                        requests include the map area being displayed and standard technical request data, such as your
+                        IP address.
                     </p>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
-                        When you choose to open or share a location using third-party apps or services, such as Apple
-                        Maps, Google Maps, Lyft, MAPS.ME, Uber, Waze, Yandex Maps, Yandex Navi, Yandex Go, or
-                        OpenStreetMap, the relevant coordinates or destination parameters are passed to that app or
-                        service. Their handling of that data is governed by their own privacy policies and terms.
+                        When you choose to open a location in another app or service, such as Apple Maps, Google Maps,
+                        Amap, Baidu Maps, Waze, Uber, Lyft, Yandex Maps, Yandex Go, MAPS.ME, or OpenStreetMap, the
+                        coordinates of that place are passed to that app or service. Their handling of that data is
+                        governed by their own privacy policies and terms.
+                    </p>
+                </section>
+
+                <section className="space-y-3 sm:space-y-4">
+                    <h2 className="text-lg font-semibold sm:text-xl">Sharing Places and Lists</h2>
+
+                    <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
+                        You can share a place or a list as a link or a QR code. A shared place includes its name,
+                        coordinates, and icon. A shared list includes its name and icon, and the names, coordinates, and
+                        icons of its places. Notes are never included.
+                    </p>
+
+                    <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
+                        You can also copy or share a link that opens a place in another map service. Such a link
+                        contains the coordinates of the place. The app shares data only when you do it yourself, and
+                        only with the people or apps you choose.
+                    </p>
+                </section>
+
+                <section className="space-y-3 sm:space-y-4">
+                    <h2 className="text-lg font-semibold sm:text-xl">In-App Purchases</h2>
+
+                    <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
+                        The app offers optional one-time purchases to support its development. They do not unlock any
+                        features. Purchases are processed by the App Store. The app receives only the result of a
+                        purchase and never your payment details.
                     </p>
                 </section>
 
@@ -97,10 +122,10 @@ export const PrivacyPolicyApp = () => {
                     <h2 className="text-lg font-semibold sm:text-xl">Data Sharing</h2>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
-                        We do not sell your personal data. We transmit only the limited information necessary to fulfill
-                        features you actively use, such as place search, reverse geocoding, map display, iCloud
-                        synchronization, and opening or sharing a destination in a third-party app or service. This may
-                        include search text, coordinates used for search context, and language or locale preference.
+                        We do not sell your personal data. We transmit only the limited information necessary for
+                        features you actively use, such as place search, map display, iCloud synchronization, opening a
+                        destination in another app, and sharing a place or a list. This may include search text,
+                        coordinates, and technical request data.
                     </p>
                 </section>
 
