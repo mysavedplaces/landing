@@ -5,7 +5,7 @@ export const PrivacyPolicyApp = () => {
                 <header className="space-y-3 sm:space-y-4">
                     <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">Privacy Policy</h1>
 
-                    <p className="text-sm text-gray-500">Last updated: December 4, 2026</p>
+                    <p className="text-sm text-gray-500">Last updated: December 7, 2026</p>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
                         This Privacy Policy applies to the <span className="font-medium">My Saved Places</span> mobile
@@ -42,10 +42,10 @@ export const PrivacyPolicyApp = () => {
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
                         If iCloud Sync is available and enabled on your device (it is on by default on supported iOS
-                        devices), the app stores your saved places, lists, and selected apps in your personal iCloud
-                        account to keep them in sync across your Apple devices and to keep them when you reinstall the
-                        app or switch devices. Recent searches and settings stay on the device. You can turn iCloud Sync
-                        off in the app settings.
+                        devices), the app stores your saved places and lists in your personal iCloud account to keep
+                        them in sync across your Apple devices and to keep them when you reinstall the app or switch
+                        devices. Selected apps, recent searches, and settings stay on the device. You can turn iCloud
+                        Sync off in the app settings.
                     </p>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
