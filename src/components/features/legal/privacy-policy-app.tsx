@@ -5,7 +5,7 @@ export const PrivacyPolicyApp = () => {
                 <header className="space-y-3 sm:space-y-4">
                     <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">Privacy Policy</h1>
 
-                    <p className="text-sm text-gray-500">Last updated: December 7, 2026</p>
+                    <p className="text-sm text-gray-500">Last updated: December 11, 2026</p>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
                         This Privacy Policy applies to the <span className="font-medium">My Saved Places</span> mobile
@@ -23,10 +23,10 @@ export const PrivacyPolicyApp = () => {
                     </p>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
-                        Data you create in the app is stored on your device and, on supported iOS devices, may be
-                        synchronized with your personal iCloud account. Some features you actively use, such as place
-                        search, map display, and opening or sharing a destination, send the minimum necessary search
-                        text, coordinates, or technical request data to the relevant service providers.
+                        Data you create in the app is stored on your device and, on iOS 17 or later with iCloud turned
+                        on, is synchronized with your private iCloud account. Some features you actively use, such as
+                        place search, map display, and opening or sharing a destination, send the minimum necessary
+                        search text, coordinates, or technical request data to the relevant service providers.
                     </p>
                 </section>
 
@@ -41,11 +41,17 @@ export const PrivacyPolicyApp = () => {
                     </p>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
-                        If iCloud Sync is available and enabled on your device (it is on by default on supported iOS
-                        devices), the app stores your saved places and lists in your personal iCloud account to keep
-                        them in sync across your Apple devices and to keep them when you reinstall the app or switch
-                        devices. Selected apps, recent searches, and settings stay on the device. You can turn iCloud
-                        Sync off in the app settings.
+                        On iOS 17 or later, when you are signed in to iCloud and iCloud is turned on for the app, the
+                        app stores your saved places and lists in your private iCloud account using Apple&apos;s
+                        CloudKit, to keep them in sync across your Apple devices and to keep them when you reinstall the
+                        app or switch devices. Selected apps, recent searches, and settings stay on the device. You can
+                        turn sync off for the app in the iCloud settings of your device.
+                    </p>
+
+                    <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
+                        If you sign out of iCloud or switch to another Apple ID on the device, the saved places and
+                        lists of the previous account are removed from the device. They stay in that account&apos;s
+                        iCloud and come back when you sign in to it again.
                     </p>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
