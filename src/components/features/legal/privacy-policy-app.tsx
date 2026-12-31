@@ -5,7 +5,7 @@ export const PrivacyPolicyApp = () => {
                 <header className="space-y-3 sm:space-y-4">
                     <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">Privacy Policy</h1>
 
-                    <p className="text-sm text-gray-500">Last updated: December 11, 2026</p>
+                    <p className="text-sm text-gray-500">Last updated: December 29, 2026</p>
 
                     <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
                         This Privacy Policy applies to the <span className="font-medium">My Saved Places</span> mobile
@@ -111,6 +111,12 @@ export const PrivacyPolicyApp = () => {
                         You can also copy or share a link that opens a place in another map service. Such a link
                         contains the coordinates of the place. The app shares data only when you do it yourself, and
                         only with the people or apps you choose.
+                    </p>
+
+                    <p className="text-sm leading-relaxed text-gray-700 sm:text-base">
+                        You can export all your saved places and lists to a KML file. The file includes the names,
+                        notes, and coordinates of your places and the names of your lists. It is created on your device
+                        and saved only where you choose. Files you import are read on your device and are not uploaded.
                     </p>
                 </section>
 
